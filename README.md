@@ -9,8 +9,6 @@
 
 - 🔭 I’m currently working on personal projects [next-tailwind](https://github.com/refugedesigns/next-tailwind)
 
-- 👨‍💻 All of my projects are available at [https://driwwwle.com/erasmusantwi](https://driwwwle.com/erasmusantwi)
-
 - 💬 Ask me about **react, node, express, next.js**
 
 - 📫 How to reach me **refugedesigns17@gmail.com**
